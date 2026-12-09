@@ -1,4 +1,8 @@
 # Simulador de Atendimento e Orçamento via WhatsApp
+> **Demonstração ao vivo:** [https://jacielefreitas63-tech.github.io/kora-sistemas-simulador/](https://jacielefreitas63-tech.github.io/kora-sistemas-simulador/)
+>
+> ![Print do projeto](screenshot.svg)
+
 
 > Aplicação web interativa desenvolvida com **HTML5**, **CSS3** e **TypeScript**, projetada para agilizar o primeiro atendimento comercial de negócios locais, prestadores de serviço e profissionais autônomos.
 
@@ -32,3 +36,7 @@ simulador-atendimento-whatsapp/
 ├── script.js       # Código JavaScript compilado para execução no navegador
 ├── tsconfig.json   # Configurações de compilação do TypeScript
 └── README.md       # Documentação do projeto
+
+---
+
+Projeto de portfólio de Jacyelle Freitas — [github.com/jacielefreitas63-tech](https://github.com/jacielefreitas63-tech)
